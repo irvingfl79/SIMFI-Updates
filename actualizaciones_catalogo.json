@@ -1,9 +1,9 @@
 {
     "linea_version":  10,
-    "version":  "1.2.16",
+    "version":  "1.2.17",
     "sistema":  "SIMFI",
-    "fecha":  "2026-12-15",
-    "sha256":  "CA2A82D00AF2B7998F3485A7FDDB8B4577CD68370F77978678763B58A4DBA986",
-    "artefacto":  "SIMFI_Actualizacion_1.2.16.zip",
-    "url":  "https://raw.githubusercontent.com/irvingfl79/SIMFI-Updates/master/SIMFI_Actualizacion_1.2.16.zip"
+    "fecha":  "2026-12-16",
+    "sha256":  "6D8C8AE88D59EA44A1F74260A89BB1CDA0DD69F1C76246E7C6C6E61A35515D6E",
+    "artefacto":  "SIMFI_Actualizacion_1.2.17.zip",
+    "url":  "https://raw.githubusercontent.com/irvingfl79/SIMFI-Updates/master/SIMFI_Actualizacion_1.2.17.zip"
 }
